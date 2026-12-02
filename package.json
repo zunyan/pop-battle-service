@@ -1,0 +1,24 @@
+{
+  "name": "pop-battle-service",
+  "version": "1.0.0",
+  "description": "安装 air(热重启)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zunyan/pop-battle-service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/zunyan/pop-battle-service/issues"
+  },
+  "homepage": "https://github.com/zunyan/pop-battle-service#readme",
+  "dependencies": {
+    "socket.io-client": "^2.5.0"
+  }
+}

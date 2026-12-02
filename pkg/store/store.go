@@ -41,6 +41,18 @@ func HasRoom(roomId string) bool {
 	return exist
 }
 
+// ResetRoom 对局结束后重置房间：状态回到等待中，全员准备状态清零（方便再来一局）
+func ResetRoom(roomId string) {
+	room, exist := RoomListMap[roomId]
+	if !exist {
+		return
+	}
+	room.Status = typings.ROOM_STATUS_WAITING
+	for _, p := range room.Players {
+		p.Status = typings.PLAYER_STATUS_PENDING
+	}
+}
+
 func FindPlayerInRoom(room *typings.Room, username string) *typings.Player {
 	var player *typings.Player
 	for _, v := range room.Players {
